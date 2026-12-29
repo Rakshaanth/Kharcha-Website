@@ -1,0 +1,18 @@
+# Kāsu
+
+> Kāsu (also written Kasu) is an expense tracker app for iPhone and Android, made in Mumbai, India, for students and young people. You log spends by Cash, Card or UPI, see your month at a glance, split bills with friends, and check whether a product is cheaper at another store before you buy.
+
+## Key facts
+- Platforms: iPhone (App Store) and Android (Google Play)
+- Price: free. The optional Check price plan is ₹99 a month or ₹799 a year in India ($8 a month or $80 a year elsewhere), after a 7-day free trial
+- Tracks: cash, debit and credit cards, and UPI payments, entered by hand
+- Privacy: no bank linking, no SMS reading, no ads. Spends, budgets and card names stay on the phone
+- Free features: spend logging, monthly summary, Wrapped recap card, Splits with friends (settle up over any UPI app)
+- Check price features: compare a product's delivered price at other stores, best credit card suggestion for each buy, price history and price drop alerts, share a link from any shopping app
+- Made by: Kāsu, Mumbai, India
+
+## Pages
+- [Home](https://rakshaanth.github.io/Kharcha-Website/): what Kāsu does, with screens from the app
+- [Support and FAQ](https://rakshaanth.github.io/Kharcha-Website/support.html): tracking, Check price, the trial, cancelling, Splits
+- [Privacy policy](https://rakshaanth.github.io/Kharcha-Website/privacy.html)
+- [Terms of use](https://rakshaanth.github.io/Kharcha-Website/terms.html)

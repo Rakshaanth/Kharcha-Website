@@ -6,6 +6,7 @@ Four static pages. No build step, no server code.
 - support.html support and FAQ
 - privacy.html privacy policy (app stores ask for this URL)
 - terms.html   terms of use
+- sitemap.xml, robots.txt, llms.txt   files that help Google and AI tools read the site
 
 ## Deploy
 Drag this folder onto Netlify Drop or Vercel, or push it to a GitHub repo and turn on GitHub Pages.
